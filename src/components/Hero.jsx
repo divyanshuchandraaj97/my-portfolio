@@ -59,7 +59,7 @@ function Hero() {
       {/* Right Profile Image */}
       <div className="hero-visual">
         <img
-          src="public\images\Profile_pic.png"
+          src="/images/Profile_pic.png"
           alt="Divyanshu - Full Stack Developer"
           className="profile-image"
         />
